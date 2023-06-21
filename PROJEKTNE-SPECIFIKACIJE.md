@@ -46,9 +46,9 @@ Neprekinjeno zaznavanje in prepoznavanje prometnih znakov med vožnjo.
 Opozorilo voznika o prisotnosti prometnih znakov.
 ## Sistemski zahtevi:
 
-Podpora za zvočno kartico.
-Podpora za krmiljenje glasbenega sistema avtomobila.
-Dovolj zmogljivosti za izvajanje konvolucijske nevronske mreže in prepoznavanje prometnih znakov v realnem času.
-Nameščene Python knjižnice PyTorch, YOLOv5 in OpenCV.
-Primeren mikrofon za zajem zvoka v avtomobilu.
-Primerna kamera za zajem cestnih slik v avtomobilu.
+* Podpora za zvočno kartico.
+* Podpora za krmiljenje glasbenega sistema avtomobila.
+* Dovolj zmogljivosti za izvajanje konvolucijske nevronske mreže in prepoznavanje prometnih znakov v realnem času.
+* Nameščene Python knjižnice PyTorch, YOLOv5 in OpenCV.
+* Primeren mikrofon za zajem zvoka v avtomobilu.
+* Primerna kamera za zajem cestnih slik v avtomobilu.
