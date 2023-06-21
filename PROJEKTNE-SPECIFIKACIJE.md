@@ -1,4 +1,4 @@
-#Opredelitev namena študentskega projekta:
+# Opredelitev namena študentskega projekta:
 Namen študentskega projekta je razviti sistem za prepoznavo glasovnih ukazov v slovenščini, namenjen upravljanju glasbe v avtomobilu. Projekt je namenjen voznikom, ki želijo preprosto in intuitivno upravljati glasbeno predvajanje med vožnjo, brez potrebe po ročnem upravljanju avtoradia ali uporabi drugih fizičnih kontrolnih elementov.
 
 ## Skupine uporabnikov in njihove potrebe:
