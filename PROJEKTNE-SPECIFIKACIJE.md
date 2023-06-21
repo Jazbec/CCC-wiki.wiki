@@ -1,23 +1,59 @@
 # Opredelitev namena študentskega projekta:
-Namen študentskega projekta je razviti sistem za prepoznavo glasovnih ukazov v slovenščini, namenjen upravljanju glasbe v avtomobilu. Projekt je namenjen voznikom, ki želijo preprosto in intuitivno upravljati glasbeno predvajanje med vožnjo, brez potrebe po ročnem upravljanju avtoradia ali uporabi drugih fizičnih kontrolnih elementov.
 
-## Skupine uporabnikov in njihove potrebe:
+Namen tega študentskega projekta je ustvariti aplikacijo, ki pomaga vozniku med vožnjo. Projekt je razdeljen na dve glavni skupini uporabnikov: voznik in potniki v avtomobilu.
 
-Vozniki: Vozniki želijo enostavno upravljati glasbo v avtomobilu, medtem ko se osredotočajo na vožnjo. Želijo imeti možnost hitro in natančno izdajati ukaze za predvajanje, pavzo, spremembo skladbe ali prilagajanje glasnosti, ne da bi se morali odmakniti od volana ali osredotočiti na druge kontrolne elemente.
+Potrebe voznika:
 
+Upravljanje zvočnega sistema avtomobila med vožnjo.
+Spremljanje prometnih znakov in opozarjanje voznika na njihovo prisotnost.
+Potrebe potnikov:
+
+Uživanje v glasbi med vožnjo.
+Varnostna opozorila o prometnih znakih.
 # Opis rešitve:
-Projekt bo uporabljal konvolucijsko nevronsko mrežo (CNN), implementirano s pomočjo knjižnice PyTorch, za prepoznavo glasovnih ukazov. Rešitev temelji na obdelavi zvočnih posnetkov glasovnih ukazov, ki jih izgovorijo vozniki, in nato klasifikaciji teh ukazov v eno od petih možnih kategorij: predvajanje, pavza, naslednja skladba, prejšnja skladba, prilagajanje glasnosti.
 
-Celoten sistem bo sestavljen iz več korakov:
+Projekt je implementiran v programskem jeziku Python in uporablja naslednje tehnologije:
 
-Zbiranje podatkov: Zvočni posnetki glasovnih ukazov v slovenščini bodo zbrani in označeni za učenje modela.
-Priprava podatkov: Zvočni posnetki bodo obdelani in pretvorjeni v ustrezno obliko za učenje nevronske mreže.
-Učenje modela: Konvolucijska nevronsko mreža bo naučena prepoznavati različne glasovne ukaze na podlagi zbirke podatkov.
-Uporaba modela: Končni model bo integriran v avtomobilski sistem za upravljanje glasbe, kjer bo sprejemal zvočne posnetke ukazov voznika in izvajal ustrezne akcije glede na prepoznane ukaze.
+PyTorch za prepoznavo zvoka s pomočjo konvolucijske nevronske mreže in spektrogramov.
+YOLOv5 in OpenCV za prepoznavo prometnih znakov.
+Aplikacija je razdeljena na dva glavna podsistema: prepoznavo zvočnih ukazov in prepoznavo prometnih znakov.
+
+Prepoznavanje zvočnih ukazov:
+
+Za prepoznavo zvoka se uporablja konvolucijska nevronska mreža, ki je bila izobražena na podatkih zvočnih ukazov.
+Uporabnik lahko izvede enega od sedmih ukazov za upravljanje glasbe v avtomobilu v slovenščini.
+Glede na prepoznani ukaz se izvede ustrezna akcija: zvišanje glasnosti, znižanje glasnosti, utišanje zvoka, predvajanje pesmi, premor predvajanja, nadaljevanje predvajanja ali preskok pesmi.
+Prepoznavanje prometnih znakov:
+
+Uporablja se tehnologija YOLOv5 v kombinaciji z OpenCV za prepoznavo prometnih znakov na cesti.
+Med vožnjo se izvaja neprekinjeno zaznavanje in prepoznavanje prometnih znakov.
+Če se zazna prometni znak, se voznik opozori z ustrezno sporočilo.
 # Funkcionalne zahteve projekta:
 
-Zbiranje podatkov:
-Sposobnost snemanja glasovnih ukazov voznikov v slovenščini.
-Shranjevanje zvočnih posnetkov z ustrezno označbo za vsak ukaz.
-Priprava podatkov:
-Pretvorba zvočnih posnetkov v ustrezno
+Prepoznavanje zvočnih ukazov:
+
+Prepoznava sedmih ukazov za upravljanje glasbe v avtomobilu v slovenščini.
+Izvedba ustrezne akcije glede na prepoznani ukaz.
+Prepoznavanje prometnih znakov:
+
+Neprekinjeno zaznavanje in prepoznavanje prometnih znakov med vožnjo.
+Opozorilo voznika o prisotnosti prometnih znakov.
+Upravljanje z glasnostjo:
+
+Zvišanje glasnosti glasbenega sistema.
+Znižanje glasnosti glasbenega sistema.
+Utišanje zvoka.
+Upravljanje z glasbo:
+
+Predvajanje pesmi.
+Premor predvajanja pesmi.
+Nadaljevanje predvajanja pesmi.
+Preskok pesmi.
+Sistemski zahtevi:
+
+Podpora za zvočno kartico.
+Podpora za krmiljenje glasbenega sistema avtomobila.
+Dovolj zmogljivosti za izvajanje konvolucijske nevronske mreže in prepoznavanje prometnih znakov v realnem času.
+Nameščene Python knjižnice PyTorch, YOLOv5 in OpenCV.
+Primeren mikrofon za zajem zvoka v avtomobilu.
+Primerna kamera za zajem cestnih slik v avtomobilu.
