@@ -1,12 +1,10 @@
 # Podopravilo: Implementacija prepoznavanja zvočnega ukaza
 
-Namena implementacije:
-
+### Namena implementacije:
 Omogočiti prepoznavanje zvočnih ukazov voznika za upravljanje glasbe med vožnjo.
-Način implementacije:
 
+### Način implementacije:
 Zajem zvočnega signala:
-
 Uporaba mikrofona za zajem zvočnega signala v avtomobilu.
 Uporaba ustrezne knjižnice v Pythonu (na primer PyAudio) za zajem zvočnih podatkov.
 Pretvorba zvočnega signala v spektrogram:
@@ -30,11 +28,10 @@ Na primer, če je prepoznani ukaz "zvišaj glasnost", se zviša glasnost glasben
 
 # Podopravilo: Implementacija prepoznavanja prometnih znakov
 
-Namena implementacije:
-
+### Namena implementacije:
 Omogočiti zaznavanje in prepoznavanje prometnih znakov med vožnjo.
-Način implementacije:
 
+### Način implementacije:
 Zajem slik iz avtomobilske kamere:
 
 Uporaba primerne kamere za zajem slik ceste med vožnjo.
