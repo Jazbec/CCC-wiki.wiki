@@ -14,10 +14,10 @@
 
 ## Opozorilo voznika na prometne znake:
 * Uporabnik želi biti opozorjen na prisotnost prometnih znakov med vožnjo.
-* Prijavi se v sistem in vključi kamere.
+* Vključi sistem.
 * Sistem neprekinjeno zaznava in prepoznava prometne znake.
-* Ko se zazna prometni znak, se vozniku prikaže sporočilo z opisom znaka.
-* Rezultat: Voznik je obveščen o prisotnosti in vrsti prometnega znaka.
+* Ko se zazna prometni znak, se vozniku prikaže zaznan prometni znak.
+* Rezultat: Voznik je obveščen o prisotnosti prometnega znaka.
 
 ## Utišanje zvoka:
 * Uporabnik želi utišati zvok glasbenega sistema med vožnjo.
