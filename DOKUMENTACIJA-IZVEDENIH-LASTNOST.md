@@ -36,23 +36,22 @@ Omogočiti zaznavanje in prepoznavanje prometnih znakov med vožnjo.
 
 * Zajem slik iz avtomobilske kamere:
 Uporaba primerne kamere za zajem slik ceste med vožnjo.
-Uporaba ustrezne knjižnice (na primer OpenCV) za zajem slik.
+Uporaba ustrezne knjižnice (na primer OpenCV) za obdelavo slik.
 
 * Uporaba modela YOLOv5 za prepoznavanje prometnih znakov:
 Uporaba knjižnice PyTorch in modela YOLOv5 za prepoznavanje objektov na slikah.
-Izbor ustrezne utežene konfiguracije modela, ki je bila izobražena za prepoznavanje prometnih znakov.
+Učenje nevronske mreže za prepoznavo prometnih znakov
 
 * Zaznavanje in prepoznavanje prometnih znakov:
 Obdelava zajetih slik s pomočjo modela YOLOv5 za prepoznavanje objektov.
 Identifikacija prometnih znakov na podlagi prepoznanih objektov in ujemanja z znaki v prednastavljeni bazi podatkov.
 
 * Prikaz prometnih znakov vozniku:
-Priprava sporočil z opisom prepoznanih prometnih znakov.
 Prikaz sporočil vozniku v avtomobilu na primeren način, na primer preko zaslona ali zvočnega opozorila.
 
 Način uporabe:
 
 Sistem neprekinjeno zajema slike ceste s kamero.
 Zajete slike se obdelajo s pomočjo modela YOLOv5 za prepoznavanje prometnih znakov.
-Če se zazna prometni znak, se prikaže ustrezno sporočilo z opisom znaka vozniku.
-Voznik je tako obveščen o prisotnosti in vrsti prometnega znaka.
+Če se zazna prometni znak, se ta znak prikaže vozniku.
+Voznik je tako obveščen o prisotnosti prometnega znaka.
