@@ -36,7 +36,7 @@ Prepoznava sedmih ukazov za upravljanje glasbe v avtomobilu v slovenščini.
 Neprekinjeno zaznavanje in prepoznavanje prometnih znakov med vožnjo.
 Opozorilo voznika o prisotnosti prometnih znakov.
 
-## Sistemski zahtevi:
+## Sistemske zahteve:
 * Podpora za zvočno kartico.
 * Podpora za krmiljenje glasbenega sistema avtomobila.
 * Dovolj zmogljivosti za izvajanje konvolucijske nevronske mreže in prepoznavanje prometnih znakov v realnem času.
