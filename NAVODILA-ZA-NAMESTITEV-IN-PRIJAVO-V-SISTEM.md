@@ -13,7 +13,7 @@ Namestite priporočeno različico PyTorch za vašo konfiguracijo.
 ## Namestitev potrebnih Python knjižnic:
 Za namestitev potrebnih knjižnic poženite naslednji ukaz v terminalu ali ukazni vrstici:
 
-* pip install librosa pyaudio opencv-python
+* pip install librosa sounddevice opencv-python numpy
 
 ## Namestitev YOLOv5:
 Klonirajte YOLOv5 repozitorij iz GitHuba z naslednjim ukazom:
